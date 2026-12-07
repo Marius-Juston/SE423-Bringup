@@ -22,7 +22,7 @@
     "@codemirror/lang-cpp": "^6.0.3",
     "@codemirror/language": "^6.13.1",
     "@codemirror/state": "^6.7.6",
-    "@codemirror/view": "^6.44.0",
+    "@codemirror/view": "^6.44.2",
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
     "@lezer/highlight": "^1.2.5",
